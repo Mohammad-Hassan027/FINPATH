@@ -1,0 +1,79 @@
+{
+  "app": {
+    "title": "FinPath",
+    "subtitle": "Verify Before You Borrow",
+    "motto": "Explainable AI Financial Safety Platform protecting borrowers in India from predatory loan apps."
+  },
+  "nav": {
+    "home": "Home & Search",
+    "forensics": "Forensics Inspector",
+    "docAnalyzer": "AI Document Scan",
+    "dtiCalculator": "Borrowing Health",
+    "scamRadar": "Scam Radar",
+    "reportFraud": "Report Fraud",
+    "admin": "Admin Moderation"
+  },
+  "hero": {
+    "badge": "ZERO BLACK-BOX RISK ENGINE",
+    "title": "Verify Every Loan App Before You Borrow",
+    "description": "Transparent regulatory verification, real-time SSL/WHOIS digital forensics, and AI OCR scan to protect gig workers and first-time borrowers from predatory lending scams.",
+    "searchPlaceholder": "Search by app name, bank name, URL (e.g. KreditBee, SBI, cashstar7days.site)...",
+    "searchBtn": "Inspect Risk Score",
+    "popularSearches": "Popular Entity Checks:"
+  },
+  "lenderCard": {
+    "verified": "VERIFIED BANK / NBFC",
+    "unverified": "UNVERIFIED ENTITY",
+    "blacklisted": "BLACK-LISTED / SCAM",
+    "underReview": "UNDER AUDIT REVIEW",
+    "scoreLabel": "Financial Safety Score",
+    "viewAudit": "View Complete Audit & Evidence",
+    "officialDomain": "Official Domain:"
+  },
+  "forensics": {
+    "title": "Digital Forensics Inspector",
+    "desc": "Inspect SSL certificates, WHOIS domain creation age, and Google Safe Browsing threat databases for any lending website or link.",
+    "inputPlaceholder": "Enter domain or URL (e.g. iciciloans24-quick.online)...",
+    "inspectBtn": "Run Forensics Audit",
+    "sslStatus": "SSL TLS Certificate",
+    "domainAge": "Domain Creation Age",
+    "safeBrowsing": "Threat Intelligence Status",
+    "daysOld": "days old"
+  },
+  "docAnalyzer": {
+    "title": "AI Document & KFS Scanner",
+    "desc": "Drop loan agreement screenshots, sanction letters, or WhatsApp offer text to detect hidden APR, short 7-day tenures, and predatory clauses.",
+    "privacyNotice": "ZERO STORAGE PRIVACY MANDATE: Aadhaar, PAN, and Bank Account numbers are automatically masked as [Identity Redacted].",
+    "dropzoneText": "Click or paste loan document text / screenshot OCR...",
+    "analyzeBtn": "Scan with Gemini AI",
+    "extractedHeader": "Extracted Loan Parameters (PII Redacted)",
+    "kfsStatus": "Key Fact Statement (KFS)"
+  },
+  "dti": {
+    "title": "Borrowing Health & DTI Calculator",
+    "desc": "Calculate your Debt-to-Income (DTI) ratio to verify if taking a new loan is financially safe for your family.",
+    "monthlyIncome": "Net Monthly Income (₹)",
+    "existingEMIs": "Existing Monthly EMIs (₹)",
+    "proposedEMI": "Proposed New EMI (₹)",
+    "calculateBtn": "Calculate Debt Health",
+    "dtiResult": "Debt-to-Income Ratio",
+    "recommendation": "Financial Advisory:"
+  },
+  "reportModal": {
+    "title": "Report Fraudulent App or Extortion",
+    "subtitle": "Help protect the community by logging evidence of fake apps, upfront fee demands, or contact list harassment.",
+    "emailLabel": "Your Email (For OTP Verification)",
+    "lenderNameLabel": "App / Lender Name",
+    "domainLabel": "App Website or Download Link",
+    "phoneLabel": "Harassing Contact Number",
+    "descLabel": "Describe Fraud Incident",
+    "submitBtn": "Send Verification OTP",
+    "otpTitle": "Enter Email OTP",
+    "verifyOtpBtn": "Confirm & Publish Report"
+  },
+  "scamRadar": {
+    "title": "Live Community Scam Radar",
+    "liveTicker": "TRENDING THREAT ALERT:",
+    "reportsCount": "Verified Complaints"
+  }
+}

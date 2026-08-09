@@ -1,0 +1,18 @@
+{
+  "name": "finpath-backend",
+  "version": "1.0.0",
+  "description": "FinPath Backend REST API Engine - Digital Forensics, AI Vision Extraction, and Risk Scoring",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@supabase/supabase-js": "^2.48.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "fuse.js": "^7.0.0"
+  }
+}
